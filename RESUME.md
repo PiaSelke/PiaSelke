@@ -8,7 +8,7 @@ performance tracking, and reporting that a staff can act on under time pressure.
 The same toolkit (statistics, modelling, automation, clear reporting) is what
 I bring to data and analyst roles.
 
-📍 Wheeling, WV, USA · Graduating May 2027, relocating to Europe June 2027
+📍 Wheeling, WV, USA · Graduating May 2027 · Open to relocation anywhere
 🔗 [GitHub](https://github.com/PiaSelke) · ✉️ pia.selke00@gmail.com
 
 ## Education
@@ -66,6 +66,15 @@ I bring to data and analyst roles.
   Flutter app (university capstone; Firebase backend no longer maintained)
 - Undergraduate research comparing AI translation systems (award-winning)
 
+## Achievements
+
+- **First place, UCB Innovation Showcase** (University of Charleston, 2025) — $800 prize
+- **Program's first AVCA All-American** — Honorable Mention, 2022; AVCA All-Atlantic Region and First Team All-MEC the same season
+- **Historic 2022 season at Charleston:** MEC South Division champions, 33 wins, first NCAA Tournament appearance in 15 years and first NCAA Tournament win since 1998; pushed top-seeded Gannon to five sets in the Atlantic Region semifinal (17 kills)
+- MEC Offensive Player of the Week, back-to-back weeks (October 2022)
+- 4.0 GPA across two bachelor's degrees
+- French language certificates A1 and A2 (2016)
+
 ## Skills
 
 - **Advanced:** Excel, R
@@ -86,5 +95,6 @@ I bring to data and analyst roles.
 ## What I'm looking for
 
 From summer 2027: data/analyst roles where statistics actually matter, and/or
-volleyball coaching roles where analysis is part of the job. Relocating to
-Europe in June 2027; EU work authorization (German citizen).
+volleyball coaching roles where analysis is part of the job. Open to
+relocation anywhere. EU work authorization (German citizen); US work
+authorization via OPT after graduation.
