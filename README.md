@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/ps-logo.svg" alt="Pia Selke" width="240"></p>
+
 # Hi, I'm Pia Selke 🏐📊
 
 **Volleyball Coach | Data Analytics | Computer Science | MBA Candidate**
