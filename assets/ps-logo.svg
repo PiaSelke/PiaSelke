@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440">
+  <rect width="640" height="440" fill="#ffffff"/>
+  <text x="205" y="300" font-family="Georgia, 'Times New Roman', serif" font-size="300" fill="#d8d2e4">P</text>
+  <text x="345" y="300" font-family="Georgia, 'Times New Roman', serif" font-size="300" fill="#68799c">S</text>
+  <line x1="95" y1="365" x2="585" y2="55" stroke="#68799c" stroke-width="1.6"/>
+  <circle cx="175" cy="314" r="5" fill="#68799c"/>
+  <circle cx="335" cy="213" r="5" fill="#68799c"/>
+  <circle cx="505" cy="105" r="5" fill="#68799c"/>
+  <text x="320" y="405" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" letter-spacing="14" fill="#68799c">PIA SELKE</text>
+</svg>
