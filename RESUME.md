@@ -8,7 +8,7 @@ performance tracking, and reporting that a staff can act on under time pressure.
 The same toolkit (statistics, modelling, automation, clear reporting) is what
 I bring to data and analyst roles.
 
-📍 Wheeling, WV, USA · Graduating May 2027 · Open to relocation anywhere
+📍 Wheeling, WV, USA · Graduating May 2027 · Willing to relocate for the right opportunity
 🔗 [GitHub](https://github.com/PiaSelke) · ✉️ pia.selke00@gmail.com
 
 ## Education
@@ -95,6 +95,6 @@ I bring to data and analyst roles.
 ## What I'm looking for
 
 From summer 2027: data/analyst roles where statistics actually matter, and/or
-volleyball coaching roles where analysis is part of the job. Open to
-relocation anywhere. EU work authorization (German citizen); US work
+volleyball coaching roles where analysis is part of the job. Willing to
+relocate internationally for the right opportunity. EU work authorization (German citizen); US work
 authorization via OPT after graduation.
