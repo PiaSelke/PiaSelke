@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/ps-logo.svg" alt="Pia Selke" width="240"></p>
+
 # Pia Selke — Resume
 
 **Volleyball Coach | Data Analytics | Computer Science | MBA Candidate**
