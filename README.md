@@ -14,6 +14,8 @@ choices, player development, match plans a team can actually execute. The same
 skills — statistics, modelling, clear reporting under time pressure — are what
 I bring to data and analyst roles.
 
+📄 **[My resume](https://github.com/PiaSelke/PiaSelke/blob/main/RESUME.md)** — education, coaching and work experience, playing career, skills, languages. This GitHub is my LinkedIn replacement; everything about me is here.
+
 ## Featured project
 
 **[Volleyball Match Statistics in R](https://github.com/PiaSelke/volleyball-match-stats-r)**
